@@ -14,6 +14,6 @@ func _on_ap_labels_animation_finished(anim_name):
 func _input(event):
 	if pressed == false and event.is_pressed() and is_disclaimed == true:
 		pressed = true
-		SceneTransitionHolder.change_scene("res://scenes/menu/hub_menu/hub_menu.tscn", "simple_fade", true)
+		SceneLoader.change_scene("res://scenes/menu/hub_menu/hub_menu.tscn", "simple_fade", true)
 	##
 ##

@@ -12,6 +12,6 @@ func _on_ap_labels_animation_finished(anim_name):
 # Press ANY BUTTON To CONTINUE
 func _input(event):
 	if event.is_pressed() and is_splashed == true:
-		SceneTransitionHolder.change_subscene_no_anim("res://scenes/menu/main/menu_main.tscn", get_parent())
+		SceneLoader.change_subscene_no_anim("res://scenes/menu/main/menu_main.tscn", get_parent())
 	##
 ##

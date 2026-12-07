@@ -24,7 +24,7 @@ buses/default_bus_layout="uid://rmcookth5pxl"
 
 PlayerPrefs="*uid://ybfjx38p6i0s"
 GameSettings="*uid://bgwwxsdschogc"
-SceneTransitionHolder="*uid://b6xayflk5k7ir"
+SceneLoader="*uid://b6xayflk5k7ir"
 
 [display]
 
