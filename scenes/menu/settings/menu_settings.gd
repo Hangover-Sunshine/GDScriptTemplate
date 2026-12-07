@@ -8,7 +8,7 @@ func _on_button_leave_pressed():
 		visible = false
 		$"../MenuPause".visible = true
 	else:
-		SceneTransitionHolder.change_sub_control_scene_no_anim("res://scenes/menu/main/menu_main.tscn", get_parent())
+		SceneTransitionHolder.change_subscene_no_anim("res://scenes/menu/main/menu_main.tscn", get_parent())
 	##
 ##
 

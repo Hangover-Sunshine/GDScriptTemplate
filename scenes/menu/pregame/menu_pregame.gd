@@ -6,5 +6,5 @@ func _on_button_play_pressed():
 ##
 
 func _on_button_exit_pressed():
-	SceneTransitionHolder.change_sub_control_scene_no_anim("res://scenes/menu/main/menu_main.tscn", get_parent())
+	SceneTransitionHolder.change_subscene_no_anim("res://scenes/menu/main/menu_main.tscn", get_parent())
 ##

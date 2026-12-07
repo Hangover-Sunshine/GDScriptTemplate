@@ -213,14 +213,7 @@ func change_scene_no_anim(scene_path:String):
 	_initialize_resource_loader()
 ##
 
-func change_subscene_no_anim(scene_path:String, sub_node:NodeScene):
-	_scene_path = scene_path
-	_sub_node = sub_node
-	_fade_out_complete = true
-	_initialize_resource_loader()
-##
-
-func change_sub_control_scene_no_anim(scene_path:String, sub_node:ControlScene):
+func change_subscene_no_anim(scene_path:String, sub_node):
 	_scene_path = scene_path
 	_sub_node = sub_node
 	_fade_out_complete = true
