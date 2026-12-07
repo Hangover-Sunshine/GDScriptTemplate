@@ -3,6 +3,8 @@
 [ext_resource type="Script" uid="uid://dqe0g7ylmmbvg" path="res://scenes/gameplay/placeholder/gp_placeholder.gd" id="1_iv21o"]
 [ext_resource type="FontFile" uid="uid://d4b72cscrvyt5" path="res://assets/fonts/brand/Quicksand-Bold.ttf" id="2_faxwv"]
 [ext_resource type="FontFile" uid="uid://bfafpfpixsbvq" path="res://assets/fonts/brand/Quicksand-Regular.ttf" id="3_fx8lo"]
+[ext_resource type="PackedScene" uid="uid://dg8tx6dk2xqmm" path="res://scenes/menu/pause/menu_pause.tscn" id="4_faxwv"]
+[ext_resource type="PackedScene" uid="uid://f1si1e8apy0t" path="res://scenes/menu/settings/menu_settings.tscn" id="5_fx8lo"]
 
 [node name="GPPlaceholder" type="Control" unique_id=1746828289]
 layout_mode = 3
@@ -36,3 +38,31 @@ theme_override_fonts/font = ExtResource("3_fx8lo")
 theme_override_font_sizes/font_size = 75
 text = "LMB - Win / RMB - Lose"
 horizontal_alignment = 1
+
+[node name="PauseLayer" type="CanvasLayer" parent="." unique_id=1244394424]
+process_mode = 2
+layer = 10
+visible = false
+
+[node name="BG" type="Control" parent="PauseLayer" unique_id=1060631766]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="PauseLayer/BG" unique_id=1480471664]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.15686275, 0.15686275, 0.15686275, 0.64705884)
+
+[node name="MenuPause" parent="PauseLayer" unique_id=1396044059 instance=ExtResource("4_faxwv")]
+
+[node name="MenuSettings" parent="PauseLayer" unique_id=1492031629 instance=ExtResource("5_fx8lo")]
+visible = false
+play_settings = true

@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://b6xayflk5k7ir"]
+
+[ext_resource type="Script" uid="uid://cuhgbb4fjwvcs" path="res://scripts/scene_loader/SceneLoader.gd" id="1_uf6y4"]
+
+[node name="SceneTransitionHolder" type="Node" unique_id=1934967418]
+process_mode = 3
+script = ExtResource("1_uf6y4")
+
+[node name="TransitionCanvasLayer" type="CanvasLayer" parent="." unique_id=596942087]
+process_mode = 1
+layer = 100000
